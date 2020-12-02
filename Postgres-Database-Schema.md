@@ -43,7 +43,9 @@
 | `path_url`    | string    | not null                  |
 | `name`        | string    | not null                  |
 | `description` | string    |                           |
+| `num_listens` | integer   | not null                  |
 | `num_likes`   | integer   | not null                  |
+| `num_shares`  | integer   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
@@ -59,6 +61,8 @@
 | `title`       | string    | not null                       |
 | `description` | string    |                                |
 | `order`       | integer   | not null                       |
+| `num_likes`   | integer   | not null                       |
+| `num_shares`  | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `uploaded_at` | datetime  | not null                       |
 
@@ -76,6 +80,8 @@
 | `title`       | string    | not null                       |
 | `description` | string    |                                |
 | `order`       | integer   | not null                       |
+| `num_likes`   | integer   | not null                       |
+| `num_shares`  | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `uploaded_at` | datetime  | not null                       |
 
