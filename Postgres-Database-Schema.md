@@ -43,7 +43,6 @@
 | `path_url`    | string    | not null                  |
 | `name`        | string    | not null                  |
 | `description` | string    |                           |
-| `tag`         | string    |                           |
 | `num_likes`   | integer   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
