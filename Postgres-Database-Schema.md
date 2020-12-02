@@ -59,7 +59,6 @@
 | `title`       | string    | not null                       |
 | `description` | string    |                                |
 | `order`       | integer   | not null                       |
-| `tag`         | integer   |                                |
 | `created_at`  | datetime  | not null                       |
 | `uploaded_at` | datetime  | not null                       |
 
