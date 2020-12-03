@@ -5,5 +5,5 @@ Welcome to the SlapCloud wiki!
 SlapCloud Live (coming soon)
 
 + [MVP List](mvp-list)
-+ [Schema](schema)
++ [Schema](postgres-database-schema)
 + [Sample State](sample-state)
