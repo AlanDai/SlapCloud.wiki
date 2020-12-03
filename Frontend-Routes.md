@@ -1,0 +1,31 @@
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/discover`
+  + `SuggestionIndex`
+    + `SuggestingIndexItem` 
+      + `SlapIndex`
+        + `SlapIndexItem`
++ `/:user_id`
+  + `ProfileIndex`
+    + `SlapIndex`
+      + `SlapIndexItem`
+    + `AlbumIndex`
+      + `AlbumIndexItem`
+    + `PlaylistIndex`
+      + `PlaylistIndexItem`
++ `/upload`
+  + `SlapForm`
+  + `AlbumForm`
++ `/:slap_id`
+  + `SlapShow`
+    + `CommentShow`
+    + `CommentForm`
+  + `SlapForm`
++ `*`
+  + `PlaylistForm`
+  + `SlapPlayerIndex`
+    + `SlapPlayerIndexItem`
