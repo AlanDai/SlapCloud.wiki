@@ -1,15 +1,20 @@
 + `/`
-  + `Splash`
+  + `Splash` - for exact path
+  + `NavBarContainer`
+    + `NavBarItem`
+  + `PlaylistForm`
+  + `SlapPlayer`
+    + `SlapPlayerItem`
 + `/login`
   + `SessionForm`
 + `/signup`
   + `SessionForm`
 + `/discover`
-  + `SuggestionIndex`
-    + `SuggestingIndexItem` 
+  + `DiscoverIndex`
+    + `DiscoverIndexItem` 
       + `SlapIndex`
         + `SlapIndexItem`
-+ `/:user_id`
++ `users/:userId`
   + `ProfileIndex`
     + `SlapIndex`
       + `SlapIndexItem`
@@ -20,12 +25,8 @@
 + `/upload`
   + `SlapForm`
   + `AlbumForm`
-+ `/:slap_id`
++ `slaps/:slapId`
   + `SlapShow`
     + `CommentShow`
     + `CommentForm`
   + `SlapForm`
-+ `*`
-  + `PlaylistForm`
-  + `SlapPlayerIndex`
-    + `SlapPlayerIndexItem`
