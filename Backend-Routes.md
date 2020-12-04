@@ -29,17 +29,9 @@
 + `PATCH /api/playlist/:id` - edits a specific playlist's information (e.g. adding a song to an playlist)
 + `DELETE /api/playlist/:id` - deletes a specific playlist
 
-## likes
-+ `POST /api/slaps/:id/likes` - like a slap
-+ `DELETE /api/slaps/:id/likes` - unlike a slap
-
-## shares
-+ `POST /api/slaps/:song_id/shares` - shares a slap
-+ `DELETE /api/slaps/:song_id/shares` - unshares a slap
-
 ## comments
-+ `GET /api/slaps/:song_id/comments` - returns all comments of a specified song
-+ `POST /api/slaps/:song_id/comments` - creates a new comment
-+ `GET /api/slaps/:song_id/comments/:id` - returns a specified comment and all child comments
-+ `PATCH /api/slaps/:song_id/comments/:id` - edits a specified comment
-+ `DELETE /api/slaps/:song_id/comments/:id` - deletes a specified comment
++ `GET /api/comments` - returns all comments of a specified song
++ `POST /api/comments` - creates a new comment
++ `GET /api/comments/:id` - returns a specified comment and all child comments
++ `PATCH /api/comments/:id` - edits a specified comment
++ `DELETE /api/comments/:id` - deletes a specified comment
