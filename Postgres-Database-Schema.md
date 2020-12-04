@@ -5,19 +5,16 @@
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |
+| `email`           | string    | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 | `bio`             | text      |                           |
 | `location`        | string    |                           |
-| `profile_pic_url` | string    |                           |
-| `cover_pic_url`   | string    |                           |
 | `display_name`    | string    | not null, indexed, unique |
 
 + index on `username, unique: true`
-+ index on `email, unique: true`
 + index on `session_token, unique: true`
 + index on `display_name, unique: true`
 
@@ -40,12 +37,9 @@
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `uploader_id` | string    | not null, indexed, unique |
-| `path_url`    | string    | not null                  |
 | `name`        | string    | not null                  |
 | `description` | string    |                           |
 | `num_listens` | integer   | not null                  |
-| `num_likes`   | integer   | not null                  |
-| `num_shares`  | integer   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
@@ -61,8 +55,6 @@
 | `title`       | string    | not null                       |
 | `description` | string    |                                |
 | `order`       | integer   | not null                       |
-| `num_likes`   | integer   | not null                       |
-| `num_shares`  | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `uploaded_at` | datetime  | not null                       |
 
@@ -80,8 +72,6 @@
 | `title`       | string    | not null                       |
 | `description` | string    |                                |
 | `order`       | integer   | not null                       |
-| `num_likes`   | integer   | not null                       |
-| `num_shares`  | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `uploaded_at` | datetime  | not null                       |
 
