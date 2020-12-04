@@ -5,12 +5,9 @@
       1: {
         id: 1,
         uploader_id: 3,
-        path_url: "https://soundhosting.com/mp4/330329ds32dggc",
         name: "Feather",
         description: "the good stuff",
-        num_listens: 20194,
-        num_likes: 702,
-        num_shares: 46
+        slapUrl: http:audio_file_url.com/302
       }
     },
     users: {
@@ -20,7 +17,8 @@
         email: "alanslaps@slapmail.com",
         bio: "uploading songs i like and maybe (probably not) made",
         location: "San Francisco, USA",
-        display_name: "Slaplan"
+        display_name: "Slaplan",
+        imgUrl: http:image_url.com/302
       }
     },
     albums: {
@@ -30,8 +28,8 @@
         title: "Modal Soul",
         description: "the late Nujabes' masterwork",
         song_ids: [1],
-        num_likes: 1039
-        num_shares: 258
+        created_at: "2019-03-19T07:22Z",
+        updated_at: "2020-11-10T01:53Z"
       }
     },
     playlists: {
@@ -40,8 +38,8 @@
         author_id: 3,
         title: "lofi playlist #1",
         song_ids: [1],
-        num_likes: 398
-        num_shares: 51
+        created_at: "2019-03-19T07:22Z",
+        updated_at: "2020-11-10T01:53Z"
       }
     },
     comments: {
@@ -50,9 +48,20 @@
         commenter_id: 3,
         song_id: 1
         parent_id: NULL,
-        body: "this part makes me very happy"
+        body: "this part makes me very happy",
+        created_at: "2019-03-19T07:22Z",
+        updated_at: "2020-11-10T01:53Z"
       }
     }
   },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Slap title can't be blank."],
+  },
+  session: { currentUserId: 3 }
 }
 ```
