@@ -37,9 +37,10 @@
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `uploader_id` | string    | not null, indexed, unique |
+| `album_id`    | string    | foreign_key, unique       |
+| `playlist_id` | string    | foreign_key, unique       |
 | `name`        | string    | not null                  |
 | `description` | string    |                           |
-| `num_listens` | integer   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
@@ -50,7 +51,6 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `song_id`     | integer   | not null, indexed, foreign key |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null                       |
 | `description` | string    |                                |
@@ -67,7 +67,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `song_id`     | integer   | not null, indexed, foreign key |
+| `song_id`     | integer   | not null, indexed, foreign key | -> use a join table instead
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null                       |
 | `description` | string    |                                |
