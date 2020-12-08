@@ -41,6 +41,7 @@
 | `playlist_id` | string    | foreign_key, unique       |
 | `name`        | string    | not null                  |
 | `description` | string    |                           |
+| `album_order` | integer   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
@@ -54,7 +55,6 @@
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null                       |
 | `description` | string    |                                |
-| `order`       | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `uploaded_at` | datetime  | not null                       |
 
