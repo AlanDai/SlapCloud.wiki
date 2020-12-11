@@ -2,7 +2,7 @@ Welcome to the SlapCloud wiki!
 
 # SlapCloud Design Documents
 
-SlapCloud Live (coming soon)
+[SlapCloud Live](https://slapcloud.herokuapp.com/#/)
 
 + [MVP List](mvp-list)
 + [Schema](postgres-database-schema)
