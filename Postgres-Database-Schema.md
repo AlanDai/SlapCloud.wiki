@@ -37,16 +37,17 @@
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `uploader_id` | string    | not null, indexed, unique |
-| `album_id`    | string    | foreign_key, unique       |
 | `playlist_id` | string    | foreign_key, unique       |
-| `name`        | string    | not null                  |
+| `name`        | string    | not null, indexed         |
 | `description` | string    |                           |
-| `album_order` | integer   | not null                  |
+| `album_id`    | string    | foreign_key               |
+| `album_order` | integer   |                           |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
 + `uploader_id` references `users`
 + index on `uploader_id`
++ index on `album_id` and `album_order` for uniqueness
 
 ## `albums`
 | column name   | data type | details                        |
